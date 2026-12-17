@@ -1,0 +1,29 @@
+.wa-button {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  background: #0b7a43;
+  color: #fff;
+  font: 600 16px/1 system-ui, sans-serif;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.wa-button:hover { background: #08613a; }
+
+.wa-button:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px #fff;
+}
+
+.wa-button--left { right: auto; left: 16px; }
+
+@media print { .wa-button { display: none; } }
